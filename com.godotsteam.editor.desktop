@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=GodotSteam Editor
+Comment=GodotSteam editor
+Exec=/usr/bin/godotsteam-editor
+Icon=godotsteam-editor
+Categories=Development;
